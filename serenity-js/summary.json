@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-08T21:16:13.079Z",
+  "generated": "2026-12-10T06:01:39.865Z",
   "title": "@serenity-js/serenity-js-playwright-ct-web-components-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "76fa5ca79306ec0c5901c5bf3dd67f6efc2f431a",
+    "commit": "e6554bf2552abd6496fb7e623e26474fa879ce51",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-web-components-template/actions/runs/48162924073"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-web-components-template/actions/runs/48483780176"
   },
   "latestRun": {
-    "timestamp": "2026-12-08T21:15:52.721Z",
-    "label": "1409",
+    "timestamp": "2026-12-10T06:01:15.137Z",
+    "label": "1416",
     "totals": {
       "passed": 18,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 20193
+    "duration": 24490
   },
   "runs": 5,
   "delta": {
@@ -48,27 +48,27 @@
     {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:115",
-      "duration": 2163
+      "duration": 2480
     },
     {
       "name": "allows for selected options to be deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:91",
-      "duration": 2049
+      "duration": 2423
     },
     {
       "name": "triggers onChange with selected options",
       "source": "components/Dropdown/Dropdown.spec.ts:71",
-      "duration": 1423
+      "duration": 1663
     },
     {
       "name": "selects the desired options",
       "source": "components/Dropdown/Dropdown.spec.ts:52",
-      "duration": 1363
+      "duration": 1621
     },
     {
-      "name": "allows for selected options to be deselected",
-      "source": "components/Dropdown/Dropdown.spec.ts:91",
-      "duration": 1139
+      "name": "shows the placeholder when no option is selected yet",
+      "source": "components/Dropdown/Dropdown.spec.ts:21",
+      "duration": 1396
     }
   ]
 }

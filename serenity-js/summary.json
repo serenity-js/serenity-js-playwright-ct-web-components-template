@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-15T11:47:44.581Z",
+  "generated": "2026-12-15T11:50:18.258Z",
   "title": "@serenity-js/serenity-js-playwright-ct-web-components-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "8b90dc20c6e629be4bf878340d6ca21fcd0f433f",
+    "commit": "0b120fdbba34cb4ff5ead2b55c883b26bee35d47",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-web-components-template/actions/runs/49532606295"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-web-components-template/actions/runs/49533038983"
   },
   "latestRun": {
-    "timestamp": "2026-12-15T11:47:15.885Z",
-    "label": "1441",
+    "timestamp": "2026-12-15T11:49:49.268Z",
+    "label": "1446",
     "totals": {
       "passed": 18,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 28450
+    "duration": 28709
   },
   "runs": 5,
   "delta": {
@@ -48,27 +48,27 @@
     {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:115",
-      "duration": 3128
+      "duration": 3144
     },
     {
       "name": "allows for selected options to be deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:91",
-      "duration": 3016
+      "duration": 3027
     },
     {
       "name": "triggers onChange with selected options",
       "source": "components/Dropdown/Dropdown.spec.ts:71",
-      "duration": 2051
+      "duration": 2065
     },
     {
       "name": "selects the desired options",
       "source": "components/Dropdown/Dropdown.spec.ts:52",
-      "duration": 2011
+      "duration": 1997
     },
     {
       "name": "shows the placeholder when no option is selected yet",
       "source": "components/Dropdown/Dropdown.spec.ts:21",
-      "duration": 1715
+      "duration": 1672
     }
   ]
 }

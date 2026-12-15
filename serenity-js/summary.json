@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-13T05:30:33.237Z",
+  "generated": "2026-12-15T03:36:29.457Z",
   "title": "@serenity-js/serenity-js-playwright-ct-web-components-template",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "b9efd81cf71ae20ccd0fd60157382a4a1b9892bf",
+    "commit": "1cd7e81073a504800ee20e69414006358a90084a",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-web-components-template/actions/runs/49071823376"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-playwright-ct-web-components-template/actions/runs/49456117474"
   },
   "latestRun": {
-    "timestamp": "2026-12-13T05:30:04.929Z",
-    "label": "1429",
+    "timestamp": "2026-12-15T03:36:08.962Z",
+    "label": "1435",
     "totals": {
       "passed": 18,
       "failed": 0,
@@ -20,7 +20,7 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 28050
+    "duration": 20323
   },
   "runs": 5,
   "delta": {
@@ -48,27 +48,27 @@
     {
       "name": "goes back to showing the placeholder when all the selected options get deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:115",
-      "duration": 3134
+      "duration": 2172
     },
     {
       "name": "allows for selected options to be deselected",
       "source": "components/Dropdown/Dropdown.spec.ts:91",
-      "duration": 3047
+      "duration": 2052
     },
     {
       "name": "triggers onChange with selected options",
       "source": "components/Dropdown/Dropdown.spec.ts:71",
-      "duration": 2062
+      "duration": 1448
     },
     {
       "name": "selects the desired options",
       "source": "components/Dropdown/Dropdown.spec.ts:52",
-      "duration": 1980
+      "duration": 1397
     },
     {
-      "name": "shows the placeholder when no option is selected yet",
-      "source": "components/Dropdown/Dropdown.spec.ts:21",
-      "duration": 1589
+      "name": "goes back to showing the placeholder when all the selected options get deselected",
+      "source": "components/Dropdown/Dropdown.spec.ts:115",
+      "duration": 1151
     }
   ]
 }
